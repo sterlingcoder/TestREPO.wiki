@@ -1,6 +1,4 @@
-*blah* blah "blah" in [markdown](blah)
-
-<script src="http://code.jquery.com/jquery-1.4.2.min.js"></script>
-<script>
-...do stuff...
-</script>
+<!-- Custom JavaScript files set in YAML front matter -->
+{% for js in page.customjs %}
+<script async type="text/javascript" src="{{ js }}"></script>
+{% endfor %}
