@@ -1,1 +1,1 @@
-![](https://www.facebook.com/tr?id=1225038147591373&ev=PageView&noscript=1)
+{{< figure src="/media/spf13.jpg" title="Steve Francia" >}}
